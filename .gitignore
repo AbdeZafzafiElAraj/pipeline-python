@@ -1,0 +1,21 @@
+# Configuración y Secretos
+.env
+mrwolf.json
+
+# Dependencias (NUNCA se suben)
+node_modules/
+package-lock.json
+
+# Python
+__pycache__/
+venv/
+*.pyc
+
+# Datos de salida
+output/
+
+# Logs y Temporales
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store

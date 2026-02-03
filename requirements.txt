@@ -1,0 +1,7 @@
+requests
+python-dotenv
+openai
+google-cloud-texttospeech
+google-auth
+pytest
+urllib3
